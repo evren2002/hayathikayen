@@ -33,5 +33,3 @@ python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt uvicorn py
 .venv/bin/uvicorn app:app --reload      # http://localhost:8000/hayathikayen
 .venv/bin/python -m pytest
 ```
-
-Built with Claude Code.
