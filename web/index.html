@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hayat Hikâyen: telefonda anlatılan hikâyeler</title>
+<meta name="description" content="Bir ürün fikrinin prototipi: yapay zekâ bir arkadaş büyüğünü ev telefonundan arar, anlattıkları onun ağzından bölüm bölüm kitap olur.">
+<meta name="theme-color" content="#0b1b1f">
+<link rel="icon" href="/hayathikayen/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/hayathikayen/static/style.css">
+<script src="/hayathikayen/static/main.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#sonra">Sahneyi geç</a>
+<main>
+
+<!-- Hikâyenin tamamı burada düz metindir. scene.js bu metni sahneye çevirir; betik çalışmazsa metin olduğu gibi okunur. -->
+<section id="sahne" class="scene" aria-label="Örnek hikâye">
+<div class="stage">
+<svg class="room" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="g-wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="wall-a"/><stop offset="1" class="wall-b"/></linearGradient>
+<linearGradient id="g-table" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="table-a"/><stop offset="1" class="table-b"/></linearGradient>
+<linearGradient id="g-phone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="phone-a"/><stop offset="1" class="phone-b"/></linearGradient>
+<linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="sky-a"/><stop offset="1" class="sky-b"/></linearGradient>
+<linearGradient id="g-ray" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d8" stop-opacity=".75"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></linearGradient>
+<radialGradient id="g-shade"><stop offset="0" stop-color="#04100f" stop-opacity=".55"/><stop offset="1" stop-color="#04100f" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="1000" fill="url(#g-wall)"/>
+<path class="tiles" d="M0 570H1600M0 630H1600M40 556V690M120 556V690M200 556V690M280 556V690M360 556V690M440 556V690M520 556V690M600 556V690M680 556V690M760 556V690M840 556V690M920 556V690M1000 556V690M1080 556V690M1160 556V690M1240 556V690M1320 556V690M1400 556V690M1480 556V690M1560 556V690M0 556H1600"/>
+<g class="window">
+<rect x="150" y="70" width="430" height="470" fill="url(#g-sky)"/>
+<circle class="moon" cx="470" cy="170" r="30"/>
+<path class="roofs" d="M150 540V440l60-44 60 44v-30h70l50-40 56 40v44h50v-24h84v110z"/>
+<path class="lit" d="M226 462h20v24h-20zM384 442h18v22h-18zM530 466h18v20h-18z"/>
+<path class="frame" d="M142 62h446v486H142zM365 62v486M142 250h446"/>
+<path class="curtain" d="M128 50C150 200 120 330 176 556H120C110 380 118 200 112 50zM602 50C580 200 610 330 554 556h56C620 380 612 200 618 50z"/>
+</g>
+<path class="ray" d="M150 70L580 70L1560 1000L560 1000z" fill="url(#g-ray)"/>
+<rect class="table" y="690" width="1600" height="310" fill="url(#g-table)"/>
+<path class="edge" d="M0 690H1600"/>
+<g class="wall-calendar"><g transform="translate(1330 190)">
+<path class="hang" d="M0-30L-46 8M0-30L46 8"/><path class="the-nail" d="M0-31v-12M-7-43h14"/>
+<rect class="sheet-back" x="-72" y="12" width="150" height="206"/><rect class="sheet-top" x="-75" y="8" width="150" height="204"/><rect class="band" x="-75" y="8" width="150" height="34"/>
+<text class="day night" y="190">SALI</text><text class="num night" y="142">22</text>
+<text class="day morning" y="190">PERŞEMBE</text><text class="num morning" y="142">24</text>
+</g></g>
+<g class="tea"><g transform="translate(800 880)">
+<ellipse class="saucer" cx="0" cy="0" rx="66" ry="15"/><path class="glass" d="M-26-92C-26-62-16-56-16-42C-16-28-28-22-26-2H26C28-22 16-28 16-42C16-56 26-62 26-92z"/><path class="tea-in" d="M-25-78C-24-60-16-54-16-42C-16-28-27-22-25-5H25C27-22 16-28 16-42C16-54 24-60 25-78z"/>
+<path class="steam" d="M-8-106C-20-126 6-138-6-160M10-104C0-122 22-134 12-152"/></g></g>
+<g class="phone"><g transform="translate(1060 868)">
+<ellipse cx="0" cy="16" rx="300" ry="56" fill="url(#g-shade)"/>
+<path class="lace-base" d="M-226 10a226 46 0 1 0 452 0a226 46 0 1 0-452 0"/><path class="lace" transform="translate(0 10)" d="M230 0a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M226.9 7.8a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M217.8 15.5a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M202.8 22.7a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M182.3 29.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M156.8 35.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M126.9 40.5a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M93.5 44.6a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M57.3 47.6a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M19.1 49.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-20 50a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-59.1 49.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-97.3 47.6a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-133.5 44.6a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-166.9 40.5a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-196.8 35.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-222.3 29.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-242.8 22.7a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-257.8 15.5a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-266.9 7.8a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-270 0a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-266.9 -7.8a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-257.8 -15.5a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-242.8 -22.7a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-222.3 -29.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-196.8 -35.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-166.9 -40.5a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-133.5 -44.6a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-97.3 -47.6a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-59.1 -49.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M-20 -50a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M19.1 -49.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M57.3 -47.6a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M93.5 -44.6a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M126.9 -40.5a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M156.8 -35.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M182.3 -29.4a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M202.8 -22.7a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M217.8 -15.5a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0M226.9 -7.8a20 5.5 0 1 1 40 0a20 5.5 0 1 1 -40 0"/><path class="lace" transform="translate(0 10)" d="M200 0L231.3 3.7M200 0L231.3 -3.7M197.5 6.3L225.5 10.8M197.5 6.3L231.3 3.5M190.2 12.4L214.2 17.7M190.2 12.4L225.7 10.7M178.2 18.2L197.6 24.1M178.2 18.2L214.5 17.5M161.8 23.5L176.2 29.9M161.8 23.5L198 24M141.4 28.3L150.4 35M141.4 28.3L176.6 29.8M117.6 32.4L120.9 39.3M117.6 32.4L150.9 34.9M90.8 35.6L88.5 42.5M90.8 35.6L121.5 39.2M61.8 38L53.8 44.7M61.8 38L89.1 42.5M31.3 39.5L17.9 45.9M31.3 39.5L54.5 44.7M0 40L-18.5 45.9M0 40L18.5 45.9M-31.3 39.5L-54.5 44.7M-31.3 39.5L-17.9 45.9M-61.8 38L-89.1 42.5M-61.8 38L-53.8 44.7M-90.8 35.6L-121.5 39.2M-90.8 35.6L-88.5 42.5M-117.6 32.4L-150.9 34.9M-117.6 32.4L-120.9 39.3M-141.4 28.3L-176.6 29.8M-141.4 28.3L-150.4 35M-161.8 23.5L-198 24M-161.8 23.5L-176.2 29.9M-178.2 18.2L-214.5 17.5M-178.2 18.2L-197.6 24.1M-190.2 12.4L-225.7 10.7M-190.2 12.4L-214.2 17.7M-197.5 6.3L-231.3 3.5M-197.5 6.3L-225.5 10.8M-200 0L-231.3 -3.7M-200 0L-231.3 3.7M-197.5 -6.3L-225.5 -10.8M-197.5 -6.3L-231.3 -3.5M-190.2 -12.4L-214.2 -17.7M-190.2 -12.4L-225.7 -10.7M-178.2 -18.2L-197.6 -24.1M-178.2 -18.2L-214.5 -17.5M-161.8 -23.5L-176.2 -29.9M-161.8 -23.5L-198 -24M-141.4 -28.3L-150.4 -35M-141.4 -28.3L-176.6 -29.8M-117.6 -32.4L-120.9 -39.3M-117.6 -32.4L-150.9 -34.9M-90.8 -35.6L-88.5 -42.5M-90.8 -35.6L-121.5 -39.2M-61.8 -38L-53.8 -44.7M-61.8 -38L-89.1 -42.5M-31.3 -39.5L-17.9 -45.9M-31.3 -39.5L-54.5 -44.7M-0 -40L18.5 -45.9M-0 -40L-18.5 -45.9M31.3 -39.5L54.5 -44.7M31.3 -39.5L17.9 -45.9M61.8 -38L89.1 -42.5M61.8 -38L53.8 -44.7M90.8 -35.6L121.5 -39.2M90.8 -35.6L88.5 -42.5M117.6 -32.4L150.9 -34.9M117.6 -32.4L120.9 -39.3M141.4 -28.3L176.6 -29.8M141.4 -28.3L150.4 -35M161.8 -23.5L198 -24M161.8 -23.5L176.2 -29.9M178.2 -18.2L214.5 -17.5M178.2 -18.2L197.6 -24.1M190.2 -12.4L225.7 -10.7M190.2 -12.4L214.2 -17.7M197.5 -6.3L231.3 -3.5M197.5 -6.3L225.5 -10.8"/>
+<g class="set">
+<path d="M-168 4C-172-30-152-62-122-112C-107-142-92-168-70-174H70C92-168 107-142 122-112C152-62 172-30 168 4Q166 18 150 18H-150Q-166 18-168 4z" fill="url(#g-phone)"/>
+<path class="shine" d="M-148-20C-138-62-108-104-92-140C-84-156-76-162-64-163H40"/>
+<path class="cradle" d="M-96-172v-30q0-8 8-8h14q8 0 8 8v30zM66-172v-30q0-8 8-8h14q8 0 8 8v30z"/>
+<circle class="plate" cx="0" cy="-80" r="64"/><g class="holes"><circle cx="21.1" cy="-119.7" r="9.5"/><circle cx="0.4" cy="-125" r="9.5"/><circle cx="-20.4" cy="-120.1" r="9.5"/><circle cx="-36.6" cy="-106.1" r="9.5"/><circle cx="-44.6" cy="-86.3" r="9.5"/><circle cx="-42.4" cy="-65" r="9.5"/><circle cx="-30.7" cy="-47.1" r="9.5"/><circle cx="-12" cy="-36.6" r="9.5"/><circle cx="9.4" cy="-36" r="9.5"/><circle cx="28.6" cy="-45.3" r="9.5"/></g><circle class="hub" cx="0" cy="-80" r="25"/><path class="stop" d="M38-40l24 20"/>
+<circle id="cord-a" cx="-160" cy="-6" r="1" fill="none"/>
+</g>
+<g class="handset"><path d="M-182-206C-182-246-146-256-112-250C-60-266 60-266 112-250C146-256 182-246 182-206C182-188 170-178 152-178H114C98-178 92-190 92-204C92-216 58-224 0-224C-58-224-92-216-92-204C-92-190-98-178-114-178H-152C-170-178-182-188-182-206z" fill="url(#g-phone)"/>
+<path class="shine" d="M-160-226C-150-242-126-242-108-238C-56-253 40-253 96-240"/><circle id="cord-b" cx="-166" cy="-182" r="1" fill="none"/></g>
+</g></g>
+<rect id="book-spot" x="140" y="832" width="500" height="10" fill="none"/>
+</svg>
+<div class="sheet" aria-hidden="true"></div>
+<canvas class="ink" aria-hidden="true"></canvas>
+
+<header class="opening">
+<h1><svg class="lettering brand" viewBox="0 -72 628 419" role="img" aria-label="Hayat Hikâyen"><path pathLength="1" d="M12 -62V96"/><path pathLength="1" d="M12 42A34 38 0 0 1 80 42V96"/><path pathLength="1" d="M104 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/><path pathLength="1" d="M196 4V96"/><path pathLength="1" d="M224 4V60A34 36 0 0 0 292 60V4"/><path pathLength="1" d="M292 60V112A34 34 0 0 1 230 128"/><path pathLength="1" d="M316 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/><path pathLength="1" d="M408 4V96"/><path pathLength="1" d="M452 -40V68A24 28 0 0 0 480 94"/><path pathLength="1" d="M432 4H478"/><path pathLength="1" d="M12 -62V96" transform="translate(0 205)"/><path pathLength="1" d="M12 42A34 38 0 0 1 80 42V96" transform="translate(0 205)"/><path pathLength="1" d="M108 4V96" transform="translate(0 205)"/><path pathLength="1" d="M108 -32h0.1" transform="translate(0 205)"/><path pathLength="1" d="M136 -62V96" transform="translate(0 205)"/><path pathLength="1" d="M192 4L136 58" transform="translate(0 205)"/><path pathLength="1" d="M156 40L196 96" transform="translate(0 205)"/><path pathLength="1" d="M218 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0" transform="translate(0 205)"/><path pathLength="1" d="M310 4V96" transform="translate(0 205)"/><path pathLength="1" d="M244 -24L266 -46L288 -24" transform="translate(0 205)"/><path pathLength="1" d="M338 4V60A34 36 0 0 0 406 60V4" transform="translate(0 205)"/><path pathLength="1" d="M406 60V112A34 34 0 0 1 344 128" transform="translate(0 205)"/><path pathLength="1" d="M433 50H522A46 46 0 1 0 507 84" transform="translate(0 205)"/><path pathLength="1" d="M548 4V96" transform="translate(0 205)"/><path pathLength="1" d="M548 42A34 38 0 0 1 616 42V96" transform="translate(0 205)"/></svg></h1>
+<p class="promise">Anneannen telefonda anlatsın, torunları kitaptan okusun.</p>
+<p class="explain">Yapay zekâ bir arkadaş, büyüğünü ev telefonundan arar ve sohbet eder. Anlattıkları onun ağzından yazıya dökülür.</p>
+<button class="answer" type="button" hidden>Telefonu aç</button>
+<p class="status">Bu bir fikir prototipi. Kimse aranmıyor, hiçbir şey satılmıyor. Nermin Hanım ve hikâyesi kurgu.</p>
+</header>
+
+<ol class="call" aria-label="Telefon görüşmesi">
+<li id="s1" data-who="a">
+<p class="who">Arayan <time>00:02</time></p>
+<p class="line">Nermin Hanım, merhaba. Ben Defne'nin size anlattığı arkadaşım. Yapay zekâyım, insan değilim. Müsait misiniz?</p>
+</li>
+<li id="s2" data-who="n">
+<p class="who">Nermin Hanım <time>00:13</time></p>
+<p class="line">Müsaitim kızım. Çayımı da koydum.</p>
+</li>
+<li id="s3" data-who="a">
+<p class="who">Arayan <time>00:18</time></p>
+<p class="line">Afiyet olsun. Konuşmayı kaydedip yazıya dökeceğim, yazıyı Defne okuyacak. Olur mu?</p>
+</li>
+<li id="s4" data-who="n">
+<p class="who">Nermin Hanım <time>00:27</time></p>
+<p class="line">Olur, kaydet. Ama yanlış bir laf edersem silersin.</p>
+</li>
+<li id="s5" data-who="a">
+<p class="who">Arayan <time>00:34</time></p>
+<p class="line">“Sil” dediğiniz yeri silerim. Geçen sefer santralde çalıştığınızı söylemiştiniz.</p>
+</li>
+<li id="s6" data-who="n">
+<p class="who">Nermin Hanım <time>00:42</time></p>
+<p class="line">Akhisar santrali, altmış dokuz senesi. Yirmi bir yaşındayım. Kulaklık kafada, önümde bir sürü fiş, bir sürü kordon. Şehirlerarası konuşacak olan bize yazdırır, sırasını beklerdi.</p>
+<svg class="memory santral" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M140 360V30Q140 22 148 22H452Q460 22 460 30V360"/><path pathLength="1" d="M110 262H490V278H110Z"/><path pathLength="1" d="M167.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M193.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M219.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M245.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M271.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M297.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M323.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M349.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M375.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M401.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0M427.6 50a2.4 2.4 0 1 1 4.8 0a2.4 2.4 0 1 1 -4.8 0"/><path pathLength="1" d="M164 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M190 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M216 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M242 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M268 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M294 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M320 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M346 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M372 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M398 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M424 70a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M164 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M190 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M216 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M242 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M268 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M294 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M320 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M346 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M372 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M398 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M424 100a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M164 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M190 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M216 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M242 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M268 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M294 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M320 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M346 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M372 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M398 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M424 130a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M164 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M190 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M216 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M242 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M268 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M294 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M320 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M346 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M372 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M398 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0M424 160a6 6 0 1 1 12 0a6 6 0 1 1 -12 0"/><path pathLength="1" d="M178 262v-22m-5 0h10v-14h-10zM212 262v-22m-5 0h10v-14h-10zM246 262v-22m-5 0h10v-14h-10zM280 262v-22m-5 0h10v-14h-10zM314 262v-22m-5 0h10v-14h-10zM348 262v-22m-5 0h10v-14h-10zM382 262v-22m-5 0h10v-14h-10zM416 262v-22m-5 0h10v-14h-10z"/><path pathLength="1" d="M212 226C212 150 238 190 248 106M280 226C280 150 186 220 196 136M314 226C314 150 368 160 378 76M382 226C382 150 394 220 404 136"/><path pathLength="1" d="M44 210A38 40 0 0 1 120 210M36 206h16v34h-16zM112 206h16v34h-16zM44 240C44 268 66 270 82 262"/><path pathLength="1" d="M150 360V300M450 360V300M150 300H450"/></svg>
+</li>
+<li id="s7" data-who="a">
+<p class="who">Arayan <time>00:59</time></p>
+<p class="line">Çok bekler miydi?</p>
+</li>
+<li id="s8" data-who="n">
+<p class="who">Nermin Hanım <time>01:03</time></p>
+<p class="line">Normal yazdırdıysan bekle babam bekle. Acelesi olan acele yazdırırdı, çok acelesi olan <span class="flash">yıldırım.</span> Yıldırım pahalıydı tabii, herkes yazdıramazdı.</p>
+<svg class="memory bolt" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M40 360V264H114V360M52 282h50M52 296h38M52 310h26M52 324h50"/><path pathLength="1" d="M136 360V234H210V360M148 252h50M148 266h38M148 280h26M148 294h50M148 308h38M148 322h26"/><path pathLength="1" d="M232 360V204H306V360M244 222h50M244 236h38M244 250h26M244 264h50M244 278h38M244 292h26M244 306h50M244 320h38"/><path pathLength="1" d="M452 0L372 178H436L392 360L540 132H466L520 0"/></svg>
+</li>
+<li id="s9" data-who="a">
+<p class="who">Arayan <time>01:16</time></p>
+<p class="line">Aklınızda kalan bir arayan var mı?</p>
+</li>
+<li id="s10" data-who="n">
+<p class="who">Nermin Hanım <time>01:22</time></p>
+<p class="line">Var. <i class="laugh">(gülüyor)</i> Hırdavatçının oğlu Kemal. Her gün öğleden sonra İzmir'i yazdırırdı, bir çivi toptancısını. <span class="laugh">Hem de yıldırım!</span></p>
+<svg class="memory poles" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M40 360V24M-4 46H84M6 76H74M2 46v-12M22 46v-12M58 46v-12M78 46v-12"/><path pathLength="1" d="M190 360V96M157.4 112.3H222.6M164.8 134.5H215.2M161.9 112.3v-8.9M176.7 112.3v-8.9M203.3 112.3v-8.9M218.1 112.3v-8.9"/><path pathLength="1" d="M305 360V150M280.8 162.1H329.2M286.3 178.6H323.7M284.1 162.1v-6.6M295.1 162.1v-6.6M314.9 162.1v-6.6M325.9 162.1v-6.6"/><path pathLength="1" d="M394 360V192M376 201H412M380.1 213.3H407.9M378.4 201v-4.9M386.6 201v-4.9M401.4 201v-4.9M409.6 201v-4.9"/><path pathLength="1" d="M462 360V224M448.4 230.8H475.6M451.5 240.1H472.5M450.2 230.8v-3.7M456.4 230.8v-3.7M467.6 230.8v-3.7M473.8 230.8v-3.7"/><path pathLength="1" d="M514 360V248M503.9 253.1H524.1M506.2 260H521.8M505.3 253.1v-2.8M509.9 253.1v-2.8M518.1 253.1v-2.8M522.7 253.1v-2.8"/><path pathLength="1" d="M2 34Q81.9 98.7 161.9 103.4M161.9 103.4Q223 151.6 284.1 155.5M284.1 155.5Q331.3 192.3 378.4 196.1M378.4 196.1Q414.3 223.9 450.2 227.1M450.2 227.1Q477.7 248 505.3 250.3M22 34Q99.3 98.7 176.7 103.4M176.7 103.4Q235.9 151.6 295.1 155.5M295.1 155.5Q340.9 192.3 386.6 196.1M386.6 196.1Q421.5 223.9 456.4 227.1M456.4 227.1Q483.1 248 509.9 250.3M58 34Q130.7 98.7 203.3 103.4M203.3 103.4Q259.1 151.6 314.9 155.5M314.9 155.5Q358.1 192.3 401.4 196.1M401.4 196.1Q434.5 223.9 467.6 227.1M467.6 227.1Q492.9 248 518.1 250.3M78 34Q148.1 98.7 218.1 103.4M218.1 103.4Q272 151.6 325.9 155.5M325.9 155.5Q367.7 192.3 409.6 196.1M409.6 196.1Q441.7 223.9 473.8 227.1M473.8 227.1Q498.3 248 522.7 250.3"/><path pathLength="1" d="M514 360C530 330 548 326 560 340C572 322 590 330 600 344"/></svg>
+</li>
+<li id="s11" data-who="a">
+<p class="who">Arayan <time>01:35</time></p>
+<p class="line">Çivi için yıldırım mı?</p>
+</li>
+<li id="s12" data-who="n">
+<p class="who">Nermin Hanım <time>01:40</time></p>
+<p class="line">Ben de onu diyorum ya! Bir hafta, iki hafta... Sonunda toptancı bana sordu: “Kızım, bu çocuk her gün çivinin fiyatını soruyor, bir kilo almıyor. Derdi ne bunun?”</p>
+<svg class="memory scale" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M230 360H370M250 360C252 338 288 340 292 320L296 110H304L308 320C312 340 348 338 350 360"/><path pathLength="1" d="M291 84a9 9 0 1 1 18 0a9 9 0 1 1 -18 0"/><path pathLength="1" d="M120 122Q300 70 480 70"/><path pathLength="1" d="M120 122L58 246M120 122L182 246M46 246H194C182 274 58 274 46 246"/><path pathLength="1" d="M480 70L418 194M480 70L542 194M406 194H554C542 222 418 222 406 194"/><path pathLength="1" d="M102 246L106 212H134L138 246ZM115 212v-7h10v7"/></svg>
+</li>
+<li id="s13" data-who="a">
+<p class="who">Arayan <time>01:59</time></p>
+<p class="line">Derdi neymiş?</p>
+</li>
+<li id="s14" data-who="n">
+<p class="who">Nermin Hanım <time>02:02</time></p>
+<p class="line"><b class="loud">Bendim!</b> Sesimi duymak için yazdırıyormuş. Ben nereden bileyim, hattı bağlıyorum, “konuşun” diyorum, çıkıyorum aradan.</p>
+<svg class="memory patch" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M106 120a44 44 0 1 1 88 0a44 44 0 1 1 -88 0M124 120a26 26 0 1 1 52 0a26 26 0 1 1 -52 0M138 120a12 12 0 1 1 24 0a12 12 0 1 1 -24 0"/><path pathLength="1" d="M406 120a44 44 0 1 1 88 0a44 44 0 1 1 -88 0M424 120a26 26 0 1 1 52 0a26 26 0 1 1 -52 0M438 120a12 12 0 1 1 24 0a12 12 0 1 1 -24 0"/><path pathLength="1" d="M150 132V188H138V238H162V188H150M450 132V188H438V238H462V188H450"/><path pathLength="1" d="M150 238C150 372 262 356 300 300C338 244 450 372 450 238"/><path pathLength="1" d="M70 40H530V200"/><path pathLength="1" d="M70 40V200"/><path pathLength="1" d="M100 62h40M430 62h40"/></svg>
+</li>
+<li id="s15" data-who="a">
+<p class="who">Arayan <time>02:13</time></p>
+<p class="line">Peki nasıl anladınız?</p>
+</li>
+<li id="s16" data-who="n">
+<p class="who">Nermin Hanım <time>02:17</time></p>
+<p class="line">Ertesi gün yine aradı. “Kemal Bey,” dedim, “çiviye zam gelmedi, boşuna yazdırmayın.” <span class="flat">Bir sustu.</span> Sonra, “O zaman iki kilo alayım,” dedi.</p>
+<svg class="memory scale" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M230 360H370M250 360C252 338 288 340 292 320L296 110H304L308 320C312 340 348 338 350 360"/><path pathLength="1" d="M291 84a9 9 0 1 1 18 0a9 9 0 1 1 -18 0"/><path pathLength="1" d="M120 96Q300 70 480 96"/><path pathLength="1" d="M120 96L58 220M120 96L182 220M46 220H194C182 248 58 248 46 220"/><path pathLength="1" d="M480 96L418 220M480 96L542 220M406 220H554C542 248 418 248 406 220"/><path pathLength="1" d="M78 220L82 186H110L114 220ZM91 186v-7h10v7M126 220L130 186H158L162 220ZM139 186v-7h10v7"/><path pathLength="1" d="M446.5 211.3L450.2 218.4M448.3 214.9L424.6 227.3M469.6 180.8L466.7 188.3M468.2 184.6L438.7 173.1M482.3 202.3L486.5 209.1M484.4 205.7L463.9 218.3M532.9 208.1L529.7 215.4M531.3 211.7L502.4 198.8M455.3 203.4L459.1 196.4M457.2 199.9L484.2 214.6M430.4 208.4L430.4 216.4M430.4 212.4L400.3 212.1M474.9 216.8L478.8 209.8M476.8 213.3L505.8 229.5M454 196.4L458.1 189.5M456 193L480.9 207.7M480.6 195.1L481.4 203.1M481 199.1L452 201.9M459 198.4L454.2 192M456.6 195.2L474.7 181.8M454.5 207.7L452.8 199.9M453.7 203.8L480.6 197.8M444.2 206L442.7 213.8M443.5 209.9L419.5 205.4M462.4 197.6L463 189.6M462.7 193.6L488.5 195.7M430.7 220.2L433.6 212.7M432.1 216.5L455.2 225.4M448.3 206.1L448.7 214.1M448.5 210.1L424.4 211.5M502.4 196.9L505 189.3M503.7 193.1L535.3 203.9M423.7 212.8L420.7 220.2M422.2 216.5L391.1 203.9M532.1 210.1L534.3 217.7M533.2 213.9L502.7 223M475.7 208.5L470.9 214.9M473.3 211.7L452.1 195.7M422.7 213.3L419.6 220.7M421.1 217L399 207.7M454.4 210.5L455.3 218.5M454.8 214.5L421.3 218.1M428.1 212.8L426.1 220.6M427.1 216.7L403.8 210.8M427.5 212.2L422.3 218.3M424.9 215.2L405.7 199.2M486 181.8L481 188M483.5 184.9L462.6 168M448.6 204.3L449.5 212.2M449 208.3L426.7 210.7M524.3 205.7L529.2 212.1M526.7 208.9L504.5 226M451.1 209.1L447.1 216M449.1 212.6L427.6 200.3M428.7 209.7L423.6 215.9M426.2 212.8L403.9 194.6M529.5 207.5L526.8 215.1M528.1 211.3L498.5 200.7M429 218.7L433.3 211.9M431.1 215.3L458.7 232.5M459.6 201.5L461.2 193.6M460.4 197.5L491.4 203.8M484.6 193.6L482.1 186M483.4 189.8L512 180.2M532.3 219.9L537.2 213.5M534.8 216.7L561.6 237M422.9 216.6L427.8 210.3M425.3 213.5L444 227.8"/></svg>
+</li>
+<li id="s17" data-who="a">
+<p class="who">Arayan <time>02:32</time></p>
+<p class="line">Aldı mı?</p>
+</li>
+<li id="s18" data-who="n">
+<p class="who">Nermin Hanım <time>02:35</time></p>
+<p class="line">Aldı tabii. Ertesi sene de evlendik. Toptancıyı da çağırdık, İzmir'den kalktı geldi adam. Düğün hediyesi ne getirdi, biliyor musun? <span class="laugh">Koca bir kasa çivi!</span></p>
+<svg class="memory crate" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M140 210H460V360H140ZM140 260H460M140 310H460M168 210V360M432 210V360"/><path pathLength="1" d="M152 235a2 2 0 1 1 4 0a2 2 0 1 1 -4 0M152 285a2 2 0 1 1 4 0a2 2 0 1 1 -4 0M152 335a2 2 0 1 1 4 0a2 2 0 1 1 -4 0M444 235a2 2 0 1 1 4 0a2 2 0 1 1 -4 0M444 285a2 2 0 1 1 4 0a2 2 0 1 1 -4 0M444 335a2 2 0 1 1 4 0a2 2 0 1 1 -4 0"/><path pathLength="1" d="M197.8 202.4L193.3 195.8M195.6 199.1L220.2 182.3M199.4 199.3L204.3 205.6M201.9 202.5L179.4 219.4M159.2 200.7L155.7 207.8M157.5 204.2L133.2 192.3M180.9 184.2L180.1 192.2M180.5 188.2L147.3 184.6M292.3 201L294.6 208.7M293.4 204.9L262.5 214.2M166.4 204.2L162.9 197M164.7 200.6L193.3 186.9M240.5 185.6L245.1 192.1M242.8 188.9L219.5 205.3M178.9 192L176.9 184.3M177.9 188.2L204.1 181.2M216.1 184.9L213.9 192.5M215 188.7L184.7 180M234.4 174.4L231.9 182M233.2 178.2L202.3 167.9M295.4 201L292.6 208.5M294 204.7L268.7 195.2M218.9 206.4L221.8 199M220.3 202.7L248.3 213.6M277.8 204.3L278.8 196.3M278.3 200.3L308.4 204.3M215.6 163L215.3 155M215.4 159L248.7 157.8M153.6 203L158.6 196.8M156.1 199.9L179.1 218.8M187.2 188.7L192.2 195M189.7 191.8L166.1 210.4M173.7 198.9L170.7 206.4M172.2 202.6L151.1 194.3M181.9 190.1L186.4 196.7M184.1 193.4L157.1 211.4M231.4 153.7L227.5 160.7M229.4 157.2L201.6 141.7M211.7 183.9L206.9 190.3M209.3 187.1L183.2 167.6M173.5 204.1L173.3 196.1M173.4 200.1L198.2 199.6M187.1 208.8L185.7 200.9M186.4 204.9L213 200M289.3 205.1L290.6 197.2M290 201.1L317.8 205.7M153.1 202.6L157.1 195.7M155.1 199.2L182.2 214.9M206.6 182.3L205.1 190.1M205.9 186.2L183 181.9M156.2 199.4L158 207.2M157.1 203.3L133.8 208.6M146.3 201.1L147.8 208.9M147 205L124.2 209.4M276.8 192L279.5 199.5M278.1 195.7L255.8 203.8M204.2 196.5L199.1 202.7M201.6 199.6L176.8 179.1M218.7 196.1L220.4 203.9M219.6 200L196.9 205.1M380.8 183.5L376.9 190.5M378.8 187L358.2 175.4M384.1 162.5L384.7 154.6M384.4 158.5L407.3 160.3M320 207.4L319.5 199.4M319.7 203.4L350.1 201.3M336 205.1L336 197.1M336 201.1L359.3 201.3M398 168.3L395.3 175.8M396.7 172L371.6 163M354.3 180.6L355.2 188.6M354.8 184.6L324.2 187.9M353 195.5L349.7 202.8M351.3 199.2L328.3 188.5M437.4 190.7L438.8 198.6M438.1 194.6L415.8 198.4M319.4 207.4L315.2 200.5M317.3 204L345.4 187M329.4 194L332.6 201.4M331 197.7L301 210.9M323.5 197L327.9 203.7M325.7 200.3L307.1 212.5M443.7 197.6L442.2 205.5M442.9 201.5L416.7 196.4M397.6 194.3L392.8 200.7M395.2 197.5L371.7 179.9M393 180.7L390.4 173.1M391.7 176.9L414.3 169.4M456.1 201.7L451.4 208.2M453.7 205L429.1 187M398.6 207.1L400.5 199.4M399.6 203.3L425.2 209.6M420.5 206.5L424.4 199.5M422.4 203L445.3 215.7M377.6 182.1L376.8 190.1M377.2 186.1L343.5 182.6M424.3 194.5L427.5 201.8M425.9 198.1L400.9 208.8M361.6 205.4L357.3 198.6M359.5 202L384.6 186.4M317.6 206.9L317.5 198.9M317.6 202.9L349.2 202.8M350.2 189.7L347.3 182.2M348.8 186L374 176M370.9 193.4L369.4 185.5M370.1 189.4L401.9 183.6M340.3 193.2L335.6 186.8M337.9 190L358.2 175.2M338.8 184L337.6 191.9M338.2 188L304.7 183M321.9 207.6L323.1 199.7M322.5 203.7L348.9 207.8"/><path pathLength="1" d="M300 360V210M300 214C250 150 214 170 222 196C228 214 270 216 300 214C350 150 386 170 378 196C372 214 330 216 300 214M300 214C286 236 272 246 262 268M300 214C314 236 328 246 338 268"/></svg>
+</li>
+<li id="s19" data-who="a">
+<p class="who">Arayan <time>02:51</time></p>
+<p class="line">Duruyor mu o çiviler?</p>
+</li>
+<li id="s20" data-who="n">
+<p class="who">Nermin Hanım <time>02:56</time></p>
+<p class="line">Elli altı sene oldu, bitmedi ki! Mutfaktaki takvim onlardan birinde asılı. Kemal “Abartma, çoğunu dükkânda sattık,” diyor.</p>
+<svg class="memory calendar" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M300 44v26M288 40h24"/><path pathLength="1" d="M297 40a3 3 0 1 1 6 0a3 3 0 1 1 -6 0"/><path pathLength="1" d="M300 62L236 104M300 62L364 104"/><path pathLength="1" d="M212 104H388V346H212ZM212 140H388"/><path pathLength="1" d="M218 346v6H394V112h-6"/><path pathLength="1" d="M262 206C262 178 298 176 298 200C298 222 262 236 262 262H300"/><path pathLength="1" d="M338 178V262M338 178L314 240H352"/><path pathLength="1" d="M248 296H352M262 312H338"/><path pathLength="1" d="M388 346C372 338 360 340 352 330"/></svg>
+</li>
+<li id="s21" data-who="a">
+<p class="who">Arayan <time>03:09</time></p>
+<p class="line">Kemal Bey'e sorar mısınız, onun sözünü de yazabilir miyim?</p>
+</li>
+<li id="s22" data-who="n">
+<p class="who">Nermin Hanım <time>03:17</time></p>
+<p class="line">“Yazsın,” diyor. <span class="laugh">İtirazı varsa yazdırsın, sırasını beklesin.</span></p>
+</li>
+<li id="s23" data-who="a">
+<p class="who">Arayan <time>03:24</time></p>
+<p class="line">Yazarım. Devam edelim mi, burada bırakalım mı?</p>
+</li>
+<li id="s24" data-who="n">
+<p class="who">Nermin Hanım <time>03:31</time></p>
+<p class="line">Bırakalım, çayım soğudu. Perşembe yine ara, sana müdürü anlatayım.</p>
+</li>
+</ol>
+
+<article class="chapter" id="bolum" aria-label="Yazıya dökülen bölüm">
+<h2><svg class="lettering title" viewBox="0 -72 850 419" role="img" aria-label="Çiviye zam gelmedi"><path pathLength="1" d="M86 19A46 46 0 1 0 86 81"/><path pathLength="1" d="M58 97C58 108 72 108 68 120C65 130 50 130 44 122"/><path pathLength="1" d="M110 4V96"/><path pathLength="1" d="M110 -32h0.1"/><path pathLength="1" d="M136 4L170 96L204 4"/><path pathLength="1" d="M230 4V96"/><path pathLength="1" d="M230 -32h0.1"/><path pathLength="1" d="M258 4V60A34 36 0 0 0 326 60V4"/><path pathLength="1" d="M326 60V112A34 34 0 0 1 264 128"/><path pathLength="1" d="M353 50H442A46 46 0 1 0 427 84"/><path pathLength="1" d="M520 4H578L520 96H580"/><path pathLength="1" d="M602 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/><path pathLength="1" d="M694 4V96"/><path pathLength="1" d="M722 4V96"/><path pathLength="1" d="M722 40A29 36 0 0 1 780 40V96"/><path pathLength="1" d="M780 40A29 36 0 0 1 838 40V96"/><path pathLength="1" d="M8 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0" transform="translate(0 205)"/><path pathLength="1" d="M100 4V112A36 34 0 0 1 32 128" transform="translate(0 205)"/><path pathLength="1" d="M127 50H216A46 46 0 1 0 201 84" transform="translate(0 205)"/><path pathLength="1" d="M242 -62V96" transform="translate(0 205)"/><path pathLength="1" d="M270 4V96" transform="translate(0 205)"/><path pathLength="1" d="M270 40A29 36 0 0 1 328 40V96" transform="translate(0 205)"/><path pathLength="1" d="M328 40A29 36 0 0 1 386 40V96" transform="translate(0 205)"/><path pathLength="1" d="M413 50H502A46 46 0 1 0 487 84" transform="translate(0 205)"/><path pathLength="1" d="M524 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0" transform="translate(0 205)"/><path pathLength="1" d="M616 -62V96" transform="translate(0 205)"/><path pathLength="1" d="M644 4V96" transform="translate(0 205)"/><path pathLength="1" d="M644 -32h0.1" transform="translate(0 205)"/></svg></h2>
+<p class="hint">Bir cümleye dokun, telefonda nasıl söylediğini gör.</p>
+<div class="prose">
+<p><span class="cum" data-from="6" data-quote="Akhisar santrali, altmış dokuz senesi. Yirmi bir yaşındayım.">Altmış dokuz senesinde Akhisar santralindeydim, yirmi bir yaşındaydım.</span>
+<span class="cum" data-from="6" data-quote="Kulaklık kafada, önümde bir sürü fiş, bir sürü kordon.">Kulaklık kafamda, önümde bir sürü fiş, bir sürü kordon.</span>
+<span class="cum" data-from="6" data-quote="Şehirlerarası konuşacak olan bize yazdırır, sırasını beklerdi.">Şehirlerarası konuşacak olan bize yazdırır, sırasını beklerdi.</span>
+<span class="cum" data-from="8" data-quote="Normal yazdırdıysan bekle babam bekle.">Normal yazdırdıysan bekle babam bekle.</span>
+<span class="cum" data-from="8" data-quote="Acelesi olan acele yazdırırdı, çok acelesi olan yıldırım.">Acelesi olan acele yazdırırdı, çok acelesi olan yıldırım.</span>
+<span class="cum" data-from="8" data-quote="Yıldırım pahalıydı tabii, herkes yazdıramazdı.">Yıldırım pahalıydı, herkes yazdıramazdı.</span></p>
+<p><span class="cum" data-from="10" data-quote="Hırdavatçının oğlu Kemal. Her gün öğleden sonra İzmir'i yazdırırdı, bir çivi toptancısını.">Hırdavatçının oğlu Kemal her gün öğleden sonra İzmir'i yazdırırdı, bir çivi toptancısını.</span>
+<span class="cum" data-from="10" data-quote="Hem de yıldırım!">Hem de yıldırım.</span>
+<span class="cum" data-from="12" data-quote="Bir hafta, iki hafta... Sonunda toptancı bana sordu: “Kızım, bu çocuk her gün çivinin fiyatını soruyor, bir kilo almıyor. Derdi ne bunun?”">Bir hafta, iki hafta, sonunda toptancı bana sordu: “Kızım, bu çocuk her gün çivinin fiyatını soruyor, bir kilo almıyor. Derdi ne bunun?”</span>
+<span class="cum" data-from="14" data-quote="Bendim!">Derdi bendim.</span>
+<span class="cum" data-from="14" data-quote="Sesimi duymak için yazdırıyormuş.">Sesimi duymak için yazdırıyormuş.</span>
+<span class="cum" data-from="14" data-quote="Ben nereden bileyim, hattı bağlıyorum, “konuşun” diyorum, çıkıyorum aradan.">Ben nereden bileyim; hattı bağlıyorum, “konuşun” diyorum, çıkıyorum aradan.</span></p>
+<p><span class="cum" data-from="16" data-quote="Ertesi gün yine aradı.">Ertesi gün yine aradı.</span>
+<span class="cum" data-from="16" data-quote="“Kemal Bey,” dedim, “çiviye zam gelmedi, boşuna yazdırmayın.”">“Kemal Bey,” dedim, “çiviye zam gelmedi, boşuna yazdırmayın.”</span>
+<span class="cum" data-from="16" data-quote="Bir sustu.">Bir sustu.</span>
+<span class="cum" data-from="16" data-quote="Sonra, “O zaman iki kilo alayım,” dedi.">Sonra, “O zaman iki kilo alayım,” dedi.</span></p>
+<p><span class="cum" data-from="18" data-quote="Ertesi sene de evlendik.">Ertesi sene evlendik.</span>
+<span class="cum" data-from="18" data-quote="Toptancıyı da çağırdık, İzmir'den kalktı geldi adam. Düğün hediyesi ne getirdi, biliyor musun? Koca bir kasa çivi!">Toptancıyı da çağırdık; İzmir'den kalktı geldi, düğün hediyesi koca bir kasa çivi getirdi.</span>
+<span class="cum" data-from="20" data-quote="Elli altı sene oldu, bitmedi ki!">Elli altı sene oldu, bitmedi.</span>
+<span class="cum" data-from="20" data-quote="Mutfaktaki takvim onlardan birinde asılı.">Mutfaktaki takvim onlardan birinde asılı.</span>
+<span class="cum" data-from="20" data-quote="Kemal “Abartma, çoğunu dükkânda sattık,” diyor.">Kemal “Abartma, çoğunu dükkânda sattık,” diyor.</span>
+<span class="cum" data-from="22" data-quote="İtirazı varsa yazdırsın, sırasını beklesin.">İtirazı varsa yazdırsın, sırasını beklesin.</span></p>
+</div>
+</article>
+
+<aside class="source" aria-live="polite" hidden>
+<p class="who"></p>
+<svg class="trace" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1"/></svg>
+<p class="raw"></p>
+</aside>
+
+<div class="book" aria-hidden="true">
+<div class="cover"></div>
+<div class="page left"><div class="face"><svg class="lettering title" viewBox="0 -72 850 419" role="img" aria-label="Çiviye zam gelmedi"><path pathLength="1" d="M86 19A46 46 0 1 0 86 81"/><path pathLength="1" d="M58 97C58 108 72 108 68 120C65 130 50 130 44 122"/><path pathLength="1" d="M110 4V96"/><path pathLength="1" d="M110 -32h0.1"/><path pathLength="1" d="M136 4L170 96L204 4"/><path pathLength="1" d="M230 4V96"/><path pathLength="1" d="M230 -32h0.1"/><path pathLength="1" d="M258 4V60A34 36 0 0 0 326 60V4"/><path pathLength="1" d="M326 60V112A34 34 0 0 1 264 128"/><path pathLength="1" d="M353 50H442A46 46 0 1 0 427 84"/><path pathLength="1" d="M520 4H578L520 96H580"/><path pathLength="1" d="M602 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/><path pathLength="1" d="M694 4V96"/><path pathLength="1" d="M722 4V96"/><path pathLength="1" d="M722 40A29 36 0 0 1 780 40V96"/><path pathLength="1" d="M780 40A29 36 0 0 1 838 40V96"/><path pathLength="1" d="M8 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0" transform="translate(0 205)"/><path pathLength="1" d="M100 4V112A36 34 0 0 1 32 128" transform="translate(0 205)"/><path pathLength="1" d="M127 50H216A46 46 0 1 0 201 84" transform="translate(0 205)"/><path pathLength="1" d="M242 -62V96" transform="translate(0 205)"/><path pathLength="1" d="M270 4V96" transform="translate(0 205)"/><path pathLength="1" d="M270 40A29 36 0 0 1 328 40V96" transform="translate(0 205)"/><path pathLength="1" d="M328 40A29 36 0 0 1 386 40V96" transform="translate(0 205)"/><path pathLength="1" d="M413 50H502A46 46 0 1 0 487 84" transform="translate(0 205)"/><path pathLength="1" d="M524 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0" transform="translate(0 205)"/><path pathLength="1" d="M616 -62V96" transform="translate(0 205)"/><path pathLength="1" d="M644 4V96" transform="translate(0 205)"/><path pathLength="1" d="M644 -32h0.1" transform="translate(0 205)"/></svg>
+<p>Altmış dokuz senesinde Akhisar santralindeydim, yirmi bir yaşındaydım.
+Kulaklık kafamda, önümde bir sürü fiş, bir sürü kordon.
+Şehirlerarası konuşacak olan bize yazdırır, sırasını beklerdi.
+Normal yazdırdıysan bekle babam bekle.
+Acelesi olan acele yazdırırdı, çok acelesi olan yıldırım.
+Yıldırım pahalıydı, herkes yazdıramazdı.</p>
+<p>Hırdavatçının oğlu Kemal her gün öğleden sonra İzmir'i yazdırırdı, bir çivi toptancısını.
+Hem de yıldırım.
+Bir hafta, iki hafta, sonunda toptancı bana sordu: “Kızım, bu çocuk her gün çivinin fiyatını soruyor, bir kilo almıyor. Derdi ne bunun?”</p>
+<span class="folio">12</span></div></div>
+<div class="page right"><div class="face">
+<p>Derdi bendim.
+Sesimi duymak için yazdırıyormuş.
+Ben nereden bileyim; hattı bağlıyorum, “konuşun” diyorum, çıkıyorum aradan.</p>
+<p>Ertesi gün yine aradı.
+“Kemal Bey,” dedim, “çiviye zam gelmedi, boşuna yazdırmayın.”
+Bir sustu.
+Sonra, “O zaman iki kilo alayım,” dedi.</p>
+<p>Ertesi sene evlendik.
+Toptancıyı da çağırdık; İzmir'den kalktı geldi, düğün hediyesi koca bir kasa çivi getirdi.
+Elli altı sene oldu, bitmedi.
+Mutfaktaki takvim onlardan birinde asılı.
+Kemal “Abartma, çoğunu dükkânda sattık,” diyor.
+İtirazı varsa yazdırsın, sırasını beklesin.</p>
+<span class="folio">13</span></div></div>
+<div class="page back"><div class="face"><svg class="plate-art" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path pathLength="1" d="M300 44v26M288 40h24"/><path pathLength="1" d="M297 40a3 3 0 1 1 6 0a3 3 0 1 1 -6 0"/><path pathLength="1" d="M300 62L236 104M300 62L364 104"/><path pathLength="1" d="M212 104H388V346H212ZM212 140H388"/><path pathLength="1" d="M218 346v6H394V112h-6"/><path pathLength="1" d="M262 206C262 178 298 176 298 200C298 222 262 236 262 262H300"/><path pathLength="1" d="M338 178V262M338 178L314 240H352"/><path pathLength="1" d="M248 296H352M262 312H338"/><path pathLength="1" d="M388 346C372 338 360 340 352 330"/></svg>
+<svg class="voice-mark" viewBox="0 0 400 60"><path/></svg>
+<p class="caption">Kitapta bu iz okutulunca Nermin Hanım’ın sesi çalacak. Buradaki iz temsilî.</p>
+<span class="folio">14</span></div></div>
+<div class="page under"><div class="face"><svg class="lettering next-title" viewBox="0 -72 516 214" role="img" aria-label="Müdür"><path pathLength="1" d="M12 4V96"/><path pathLength="1" d="M12 40A29 36 0 0 1 70 40V96"/><path pathLength="1" d="M70 40A29 36 0 0 1 128 40V96"/><path pathLength="1" d="M156 4V60A34 36 0 0 0 224 60V4"/><path pathLength="1" d="M224 60V96"/><path pathLength="1" d="M174 -32h0.1"/><path pathLength="1" d="M206 -32h0.1"/><path pathLength="1" d="M248 50a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/><path pathLength="1" d="M340 -62V96"/><path pathLength="1" d="M368 4V60A34 36 0 0 0 436 60V4"/><path pathLength="1" d="M436 60V96"/><path pathLength="1" d="M386 -32h0.1"/><path pathLength="1" d="M418 -32h0.1"/><path pathLength="1" d="M464 4V96"/><path pathLength="1" d="M464 44A34 38 0 0 1 506 6"/></svg>
+<p class="soon">Perşembe günü anlatacak.</p>
+<span class="folio">15</span></div></div>
+</div>
+
+<p class="ending">Müdürün hikâyesi perşembeye.</p>
+
+<div class="controls" hidden>
+<button class="play" type="button">Oynat</button>
+<button class="next" type="button">Bölüme geç</button>
+<button class="sound" type="button" aria-pressed="false">Ses kapalı</button>
+</div>
+</div>
+</section>
+
+<div id="sonra" class="after" tabindex="-1">
+<section class="prologue">
+<p class="big">Az önce okuduğun bölümde Nermin Hanım’ın <mark>söylemediği hiçbir şey yok.</mark></p>
+<div class="edits">
+<p>Her cümle, telefondaki bir sözüne bağlı. Bölüm yazılırken yapılan iş küçük:</p>
+<table>
+<thead><tr><th scope="col">Telefonda</th><th scope="col">Bölümde</th></tr></thead>
+<tbody>
+<tr><td>Kulaklık kafada</td><td>Kulaklık kafamda</td></tr>
+<tr><td>Bendim!</td><td>Derdi bendim.</td></tr>
+<tr><td>bitmedi ki!</td><td>bitmedi.</td></tr>
+<tr><td><s>Çayımı da koydum.</s></td><td>Çay sohbette kaldı.</td></tr>
+</tbody>
+</table>
+<details><summary>Görüşmenin tam metnini oku</summary><ol class="transcript"></ol></details>
+</div>
+</section>
+
+<section class="weeks" aria-labelledby="nasil">
+<h2 id="nasil">Nasıl işleyecek</h2>
+<dl>
+<div><dt>İlk gün</dt><dd>Büyüğünü sen ararsın, arkadaşı sen tanıtırsın. O da numarayı telefonuna kaydeder. İkinci aramada karşısına yabancı bir numara çıkmaz.</dd></div>
+<div><dt>Kararlaştırılan saatte</dt><dd>Ev telefonu çalar. Uygulama, internet, akıllı telefon gerekmez. Canı isterse kayıtlı numarayı kendisi de arar.</dd></div>
+<div><dt>Ertesi sabah</dt><dd>Konuşma bir bölüm olur. Büyüğün onay verirse aileye gider, yanında kendi sesinden kısa kesitlerle.</dd></div>
+<div><dt>Yeterince bölüm birikince</dt><dd>Basılı kitap eve gelir. Sayfalardaki işaretler telefonla okutulunca o anın sesi çalar.</dd></div>
+<div><dt>Belki sonra</dt><dd>Her hikâyeden kısa, çizimli bir film.</dd></div>
+</dl>
+<p class="note">Bunların hepsi tasarım. Bugün çalışan tek şey bu sayfa.</p>
+</section>
+
+<section class="trust" aria-labelledby="guven">
+<h2 id="guven">Anlatan o, karar da onun</h2>
+<p class="lead">Aşağıdakiler ürün yapılırsa uyacağı kurallar. Henüz çalışan özellikler değil.</p>
+<dl>
+<div><dt>Kim dinleyebilir?</dt><dd>Başta yalnızca büyüğün kendisi ve aramayı kuran kişi. Başka biri ancak büyüğün telefonda “olur” derse eklenir.</dd></div>
+<div><dt>İzin nasıl alınır?</dt><dd>Her görüşme aynı bilgiyle başlar: arayan yapay zekâdır, konuşma kaydedilecektir, yazıyı şu kişi okuyacaktır. “Hayır” derse kayıt başlamaz.</dd></div>
+<div><dt>Söylediğine pişman olursa?</dt><dd>“Bunu sil” demesi yeter. O kısım sesten de yazıdan da çıkar. Basılmış kitap geri alınamaz, bu yüzden baskıdan önce her bölüm ona okunur.</dd></div>
+<div><dt>Üzülürse?</dt><dd>Arkadaş üstelemez. Konuyu değiştirmeyi ya da kapatmayı önerir. Terapist gibi davranmaz.</dd></div>
+<div><dt>Fenalaşırsa?</dt><dd>112’yi aramasını söyler, aileden seçilen kişiye haber verir. Yine de bir acil durum hizmeti değildir, ona güvenip tedbiri bırakmamak gerekir.</dd></div>
+<div><dt>“Dur” derse?</dt><dd>Görüşme o anda biter. Kendisi istemedikçe bir daha aranmaz.</dd></div>
+<div><dt>Dolandırıcıdan nasıl ayırır?</dt><dd>Arkadaş para, şifre, kimlik ya da adres sormaz. Ekrandaki numara taklit edilebilir. Şüphelenirse kapatır, kayıtlı numarayı kendisi arar. Korkusu yersiz değil: <a href="https://www.haberturk.com/once-istanbul-sonra-mersin-yaslilari-hedef-aldilar-3750662">kendini polis ve savcı olarak tanıtanlar</a> yaşlıları telefonla arıyor.</dd></div>
+</dl>
+</section>
+
+<section class="try" id="dene" aria-labelledby="dene-baslik">
+<h2 id="dene-baslik">Kendi anınla dene</h2>
+<div id="try-off">
+<p class="lead">Bu bölüm şu an kapalı. Yazdığın anıyı bölüme çevirmek için Claude API anahtarı gerekiyor, bu sitede tanımlı değil. Hazır bir metni senin sonucunmuş gibi göstermiyoruz.</p>
+<p>Beklerken bu sorulardan birini bugün bir büyüğüne sorabilirsin:</p>
+<ul class="questions">
+<li>İlk maaşınla ne aldın?</li>
+<li>Çocukken evde en çok neye kızılırdı?</li>
+<li>Eşinle ilk nerede karşılaştın?</li>
+<li>Bugüne kadar sakladığın en işe yaramaz eşya ne?</li>
+</ul>
+</div>
+<form id="try-form" hidden>
+<label for="question">Soru</label>
+<select id="question"></select>
+<label for="memory">Anın, kendi sözlerinle</label>
+<textarea id="memory" rows="8" minlength="60" maxlength="2000" required></textarea>
+<p class="note">Yazdığın metin, bölümü yazması için Anthropic’in Claude API’sine gider. Bu site metni saklamaz. Gerçek ad ve özel bilgi yazma.</p>
+<div id="code-row" hidden><label for="code">Demo kodu</label><input id="code" autocomplete="off"></div>
+<button type="submit">Bölüme çevir</button>
+<p id="try-status" role="status"></p>
+</form>
+<article id="try-result" hidden></article>
+</section>
+
+<section class="unknown" aria-labelledby="bilinmeyen">
+<h2 id="bilinmeyen">Henüz bilmediklerimiz</h2>
+<dl>
+<div><dt>Büyükler bir yapay zekâyla on dakika konuşur mu?</dt><dd>Denemesi: torunu yanındayken beş kişiyle birer görüşme.</dd></div>
+<div><dt>Ev telefonundan gelen ses, yöre ağzıyla, doğru yazıya dökülür mü?</dt><dd>Denemesi: izin alınmış on kısa kaydı elle yazılmış metinle karşılaştırmak.</dd></div>
+<div><dt>Aile kitabı ister mi, yoksa ses kaydı yeter mi?</dt><dd>Denemesi: aynı görüşmeden bir bölüm ve bir ses kesiti göndermek, hangisinin açıldığına bakmak.</dd></div>
+</dl>
+<p class="note">Bu fikirde ilk değiliz. <a href="https://buy.storii.com/pages/faqs">Storii</a> ve <a href="https://welcome.storyworth.com/">Storyworth</a> telefonla da kayıt alıyor, <a href="https://www.remento.co/">Remento</a> bağlantıyla. Türkiye’de <a href="https://apps.apple.com/tr/app/bir-varm%C4%B1%C5%9F/id6818510057">Bir Varmış</a> soruları WhatsApp’tan gönderip cevapları kitapta topluyor. Buradaki fikirde büyüğün yalnızca çalan telefonu açar.</p>
+</section>
+</div>
+</main>
+<footer><p>Hayat Hikâyen bir fikir prototipidir. Arama yapılmaz, ses kaydedilmez, satış yoktur. Çerez ve izleyici kullanılmaz.</p><p>Çizimler, harfler ve hikâye bu sayfa için hazırlandı. Claude Code ile geliştirildi. <a href="/" class="home">evrendu</a></p></footer>
+</body>
+</html>
