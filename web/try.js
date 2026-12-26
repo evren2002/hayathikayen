@@ -7,7 +7,7 @@ const API = "/hayathikayen/api/";
 export async function startTry() {
   const config = await fetch(API + "config").then(r => r.json()).catch(() => ({ ai: false }));
   if (!config.ai) return;
-  $("#try-off").hidden = true;
+  $("#dene").hidden = false;
   $("#try-form").hidden = false;
   $("#code-row").hidden = !config.code_required;
   $("#question").append(...config.questions.map(q => el("option", {}, q)));
@@ -19,7 +19,7 @@ async function submit(event) {
   const button = $("#try-form button"), status = $("#try-status");
   button.disabled = true;
   $("#try-result").hidden = true;
-  status.textContent = "Yazılıyor. Yarım dakika sürebilir.";
+  status.textContent = "Yazıyorum, yarım dakika sürebilir.";
   try {
     const r = await fetch(API + "chapter", {
       method: "POST",
@@ -27,9 +27,9 @@ async function submit(event) {
       body: JSON.stringify({ question: $("#question").value, memory: $("#memory").value }),
     });
     const data = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Metni kontrol et: 60 ile 2000 karakter arası olmalı.");
+    if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Biraz daha uzun ya da kısa yazman lazım (60-2000 karakter).");
     show(data);
-    status.textContent = "Taslak hazır. Bir cümleye dokun, senin hangi sözünden geldiğini gör.";
+    status.textContent = "Hazır. Cümlelere dokunursan senin nasıl söylediğini görürsün.";
   } catch (e) {
     status.textContent = e instanceof TypeError ? "Sunucuya ulaşılamadı. Tekrar dene." : e.message;
   }
